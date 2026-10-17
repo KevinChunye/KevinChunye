@@ -1,13 +1,15 @@
 # Hi, I'm Kevin 👋
 
-I work at the intersection of machine learning, quantitative finance, and intelligent systems.
+Quant research & AI at MIT, working across deep learning and AI infra.
 
-## What I'm building
+🌐 [kevinchunye.github.io/kevinhcw.github.io](https://kevinchunye.github.io/kevinhcw.github.io/)
 
-**[AutoXiv](https://autoxiv.com)** — Trying RSI and Verifying AI outputs
+## Building
+
+**[AutoXiv](https://autoxiv.com)** — experiments in recursive self-improvement (RSI) and verifying AI outputs.
 
 ## Interests
 
-- Quant research: systematic trading & asset pricing
-- Algo engineering: low latency stuff
-- Deep learning & AI infra: LLM inference, quantization, research infrastructure 
+- **Quant research:** systematic trading, asset pricing
+- **Algo engineering:** low latency stuff
+- **AI infrastructure:** LLM inference, quantization, research tooling
