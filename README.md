@@ -8,6 +8,6 @@ I work at the intersection of machine learning, quantitative finance, and intell
 
 ## Interests
 
-- Systematic trading & asset pricing research
-- AI safety: prompt injection, LLM tool-selection bias, multi-agent security
-- AI + Research infrastructure
+- Quant research: systematic trading & asset pricing
+- Algo engineering: low latency stuff
+- Deep learning & AI infra: LLM inference, quantization, research infrastructure 
